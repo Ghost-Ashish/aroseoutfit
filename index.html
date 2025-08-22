@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arose - Your Fashion Inspiration</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .section-hidden {
+            display: none;
+        }
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Footer Links */
+        .footer{
+            color:linear-gradient(135deg, #28356d 0%, #764ba2 100%);
+            padding: 2rem 0;
+            text-align: center;
+            color: #6c757d;
+        }
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-link {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.footer-link::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--secondary);
+    transition: width 0.3s ease;
+}
+
+.footer-link:hover {
+    color: var(--secondary);
+}
+
+.footer-link:hover::after {
+    width: 100%;
+}
+
+.hero-image-wrapper:hover {
+    transform: scale(1.05);
+    border-width: 4px;
+    box-shadow: 0 10px 30px rgba(229, 9, 20, 0.3);
+} 
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2 cursor-pointer">
+                    <span class="text-xl font-bold text-gray-800">Arose</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors">Home</a>
+                    <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors">How It Works</a>
+                    <a href="#" class="text-gray-600 hover:text-purple-600 transition-colors" onclick="showContact()">Contact</a>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="https://ghost-ashish.github.io/Arose/" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                        Login
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Discover Your Perfect Outfit</h1>
+            <p class="text-lg md:text-xl mb-8">Try Before You Buy with our outfit ideas tailored just for you.</p>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/9103b866-b5a4-45e1-b9bb-b6fba58c01a0.png" alt="Fashion Model" class="mx-auto rounded-lg shadow-lg mb-6" />
+            <button class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                Get Started
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-hidden py-16 md:py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-8 md:mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Contact Us</h2>
+                <p class="text-gray-600">We'd love to hear from you! Reach out to us for any inquiries.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-6 md:p-8 fade-in">
+                <h3 class="text-xl font-semibold text-gray-800 mb-6">Our Team</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between">
+                        <span class="font-semibold">Ashish  (Founder)</span>
+                        <span class="text-gray-600">ashish@example.com</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-semibold">Ashish kumar gupta (Co-founder)</span>
+                        <span class="text-gray-600">ashishkg@example.com</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-semibold">Anushka (Co-founder)</span>
+                        <span class="text-gray-600">anushka@example.com</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="font-semibold">Aryan (Co-founder)</span>
+                        <span class="text-gray-600">aryan@example.com</span>
+                    </div>
+                </div>
+                <div class="mt-6">
+                    <p class="text-gray-600">Location: Lucknow(Jankipuram)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function showContact() {
+            const contactSection = document.getElementById('contact');
+            contactSection.classList.remove('section-hidden');
+            contactSection.classList.add('fade-in');
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+        contactSection.forEach(pane => {
+                pane.classList.remove('active');
+            });
+    </script>
+ <footer class="footer">
+       
+        <div class="footer-links">
+            <a href="#" class="footer-link">Privacy Policy</a>
+            <a href="#" class="footer-link">Terms of Service</a>
+            <a href="#" class="footer-link">Contact</a>
+        </div>
+        <p>&copy; 2025 Arose. All rights reserved.</p>
+    </footer>
+</body>
+</html>
